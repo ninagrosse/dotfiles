@@ -25,7 +25,7 @@ theme = catppuccin-mocha.conf
 # Cursor / Mouse
 shell-integration-features = no-cursor
 mouse-hide-while-typing = true
-cursor-style = underline
+cursor-style = block
 cursor-style-blink = false
 
 # disable ctrl+shift+j so it can be used in Herdr
