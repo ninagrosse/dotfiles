@@ -1,0 +1,5 @@
+[tools]
+codex = { version = "latest", minimum_release_age = "0s" }
+node = "lts"
+"npm:@fission-ai/openspec" = "latest"
+pnpm = "latest"
