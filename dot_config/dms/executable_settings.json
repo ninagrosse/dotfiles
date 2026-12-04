@@ -352,12 +352,30 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -433,8 +451,11 @@
     }
   },
   "frameMode": "separate",
-  "configVersion": 46,
+  "configVersion": 50,
   "wellbeingEnabled": false,
   "notificationTrailingShortcut": "hints",
-  "motionDuration": 0
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "useAutoLocation": true,
+  "reduceMotion": false
 }
