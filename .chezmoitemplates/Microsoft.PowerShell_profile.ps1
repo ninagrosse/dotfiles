@@ -43,9 +43,10 @@ function y {
       Set-Location -LiteralPath $cwd
   }
   Remove-Item -Path $tmp
-  # Reset cursor to underline
-  $esc = [char]27
-  Write-Host -NoNewline "$esc[4 q"
+}
+
+function gclogin {
+    gcloud auth application-default login --login-config="$HOME/login-config.json"
 }
 
 # mise activate

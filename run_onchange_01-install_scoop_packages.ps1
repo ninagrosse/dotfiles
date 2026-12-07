@@ -6,6 +6,7 @@ $buckets = @(
 
 $packages = @(
   "age",
+  "atuin",
   "bat",
   "chafa",
   "curl",
