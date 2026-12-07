@@ -1,0 +1,278 @@
+[layout]
+gap = 5
+outer_gap_left = 5
+outer_gap_right = 5
+outer_gap_top = 5
+outer_gap_bottom = 5
+centering_mode = "just_in_view"
+center_single_column = false
+center_past_edges = false
+width_presets = [
+    0.333,
+    0.5,
+    0.8,
+    1.0,
+    0.6,
+    0.7,
+    0.9,
+]
+default_width_preset = 2
+height_presets = [
+    0.333,
+    0.5,
+    0.667,
+]
+
+[appearance]
+language = "en"
+active_border = true
+active_border_color = "4285F4"
+active_border_width = 1
+active_border_position = "outside"
+tab_strip_height = 28
+tab_strip_bg = "1F1F1F"
+tab_strip_active_bg = "303030"
+tab_strip_active_text = "FFFFFF"
+tab_strip_inactive_text = "A0A0A0"
+tab_strip_opacity = 230
+
+[behavior]
+focus_new_windows = true
+new_window_monitor = "focused"
+track_focus_changes = true
+log_level = "info"
+focus_follows_mouse = false
+focus_follows_mouse_delay_ms = 100
+disable_snap_layouts = true
+check_for_updates = true
+tab_close_action = "close_window"
+swap_chain_ghost_animation = true
+floating_above_tiled = false
+new_window_placement = "new_column"
+taskbar_buttons = "show_all"
+workspace_edge_wrap = false
+mouse_follows_focus = false
+fullscreen_follows_focus = true
+skip_empty_workspaces = false
+
+[hotkeys]
+scroll_modifier = "Ctrl+Alt"
+disabled = []
+"Ctrl+Alt+F" = "toggle_floating"
+"Ctrl+Alt+Shift+6" = "move_to_workspace_6"
+"Ctrl+Alt+Shift+F" = "toggle_fullscreen"
+"Ctrl+Alt+Win+Shift+." = "move_to_monitor_right"
+"Ctrl+Alt+Win+Up" = "focus_monitor_up"
+"Ctrl+Alt+S" = "scratchpad_toggle"
+"Ctrl+Alt+Win+." = "focus_monitor_right"
+"Ctrl+Alt+Win+," = "focus_monitor_left"
+"Ctrl+Alt+0" = "equalize_widths"
+"Ctrl+Alt+C" = "center_column"
+"Ctrl+Alt+H" = "focus_left"
+"Ctrl+Alt+Home" = "focus_start"
+"Ctrl+Alt+Shift+." = "expel_to_right"
+"Ctrl+Alt+Shift+7" = "move_to_workspace_7"
+"Ctrl+Alt+7" = "switch_workspace_7"
+"Ctrl+Alt+Win+Shift+," = "move_to_monitor_left"
+"Ctrl+Alt+Win+Shift+Up" = "move_to_monitor_up"
+"Ctrl+Alt+R" = "refresh"
+"Ctrl+Alt+," = "consume_from_left"
+"Ctrl+Alt+Shift+9" = "move_to_workspace_9"
+"Ctrl+Alt+Y" = "toggle_sticky"
+"Ctrl+Alt+Shift+8" = "move_to_workspace_8"
+"Ctrl+Alt+Shift+End" = "move_column_to_end"
+"Ctrl+Alt+-" = "cycle_width_down"
+"Ctrl+Alt+Shift+Home" = "move_column_to_start"
+"Ctrl+Alt+Win+Down" = "focus_monitor_down"
+"Ctrl+Alt+Shift+0" = "equalize_heights"
+"Ctrl+Alt+." = "consume_from_right"
+"Ctrl+Alt+Shift+L" = "move_column_right"
+"Ctrl+Alt+End" = "focus_end"
+"Ctrl+Alt+4" = "switch_workspace_4"
+"Ctrl+Alt+M" = "maximize_column"
+"Ctrl+Alt+Shift+PageDown" = "move_to_workspace_next"
+"Ctrl+Alt+Shift+1" = "move_to_workspace_1"
+"Ctrl+Alt+Shift+J" = "move_window_down"
+"Ctrl+Alt+T" = "toggle_tabbed"
+"Ctrl+Alt+W" = "close_window"
+"Ctrl+Alt+Space" = "toggle_overview"
+"Ctrl+Alt+Shift+K" = "move_window_up"
+"Ctrl+Alt+Shift+3" = "move_to_workspace_3"
+"Ctrl+Alt+Shift+," = "expel_to_left"
+"Ctrl+Alt+3" = "switch_workspace_3"
+"Ctrl+Alt+Shift+-" = "cycle_height_down"
+"Ctrl+Alt+L" = "focus_right"
+"Ctrl+Alt+Shift+S" = "scratchpad_stash"
+"Ctrl+Alt+Shift+4" = "move_to_workspace_4"
+"Ctrl+Alt+Shift+5" = "move_to_workspace_5"
+"Ctrl+Alt+[" = "move_window_left"
+"Ctrl+Alt+5" = "switch_workspace_5"
+"Win+Ctrl+Escape" = "panic_revert"
+"Ctrl+Alt+J" = "focus_down"
+"Ctrl+Alt+=" = "cycle_width_up"
+"Ctrl+Alt+Win+Shift+Down" = "move_to_monitor_down"
+"Ctrl+Alt+6" = "switch_workspace_6"
+"Ctrl+Alt+I" = "workspace_prev"
+"Ctrl+Alt+Shift+=" = "cycle_height_up"
+"Ctrl+Alt+Shift+H" = "move_column_left"
+"Ctrl+Alt+9" = "switch_workspace_9"
+"Ctrl+Alt+1" = "switch_workspace_1"
+"Ctrl+Alt+K" = "focus_up"
+"Ctrl+Alt+8" = "switch_workspace_8"
+"Ctrl+Alt+]" = "move_window_right"
+"Ctrl+Alt+U" = "workspace_next"
+"Ctrl+Alt+Shift+PageUp" = "move_to_workspace_prev"
+"Ctrl+Alt+Shift+R" = "reload"
+"Ctrl+Alt+P" = "toggle_pause"
+"Ctrl+Alt+2" = "switch_workspace_2"
+"Ctrl+Alt+Shift+2" = "move_to_workspace_2"
+
+[[window_rules]]
+match_class = "MozillaDialogClass"
+action = "tile"
+corner_style = "square"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_title = "Task-Manager"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "java.exe"
+action = "ignore"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "explorer.exe"
+action = "tile"
+open_maximized = false
+column_width = 0.7
+sticky = false
+
+[[window_rules]]
+match_executable = "WindowsTerminal.exe"
+action = "tile"
+open_on_workspace = 1
+open_maximized = false
+column_width = 1.0
+sticky = false
+
+[[window_rules]]
+match_executable = "idea64.exe"
+action = "tile"
+open_on_workspace = 2
+open_maximized = false
+column_width = 1.0
+sticky = false
+
+[[window_rules]]
+match_executable = "AutoHotkeyUX.exe"
+action = "ignore"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "openvpn-gui.exe"
+action = "ignore"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "EpostMailer_N.exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "7zFM.exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "pdf24-DocTool.exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "saplogon..exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "msedge.exe"
+action = "tile"
+open_on_workspace = 3
+open_maximized = false
+column_width = 1.0
+sticky = false
+
+[[window_rules]]
+match_executable = "OUTLOOK.EXE"
+action = "tile"
+open_on_workspace = 2
+open_maximized = false
+column_width = 0.9
+sticky = false
+
+[[window_rules]]
+match_executable = "ms-teams.exe"
+action = "tile"
+open_maximized = false
+column_width = 1.0
+sticky = false
+
+[[window_rules]]
+match_executable = "PowerToys.Peek.UI.exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_executable = "jabra-direct.exe"
+action = "ignore"
+open_maximized = false
+sticky = false
+
+[[window_rules]]
+match_title = ".*Little Zen"
+match_executable = "zen.exe"
+action = "float"
+open_maximized = false
+sticky = false
+
+[gestures]
+enabled = true
+wheel_swipes = true
+raw_input = true
+swipe_left = "focus_left"
+swipe_right = "focus_right"
+swipe_up = "workspace_next"
+swipe_down = "workspace_prev"
+scroll_up = "focus_next"
+scroll_down = "focus_prev"
+
+[snap_hints]
+enabled = true
+duration_ms = 200
+opacity = 128
+
+[animation]
+layout_duration_ms = 150
+workspace_switch_duration_ms = 200
+scroll_duration_ms = 200
+overview_duration_ms = 150
+easing = "ease_out"
+reduce_motion_on_battery = true
+
+[workspaces]
+names = []
+
+[overview]
+render = "live"
