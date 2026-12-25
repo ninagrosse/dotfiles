@@ -31,6 +31,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -451,11 +452,12 @@
     }
   },
   "frameMode": "separate",
-  "configVersion": 50,
+  "configVersion": 54,
   "wellbeingEnabled": false,
   "notificationTrailingShortcut": "hints",
   "motionDuration": 0,
   "controlCenterColumns": 8,
   "useAutoLocation": true,
-  "reduceMotion": false
+  "reduceMotion": false,
+  "displayProfileAutoSelect": true
 }
