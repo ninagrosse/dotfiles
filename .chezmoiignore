@@ -5,6 +5,7 @@ Dockerfile
 Brewfile
 packages-arch.sh
 key.txt.age
+key-pq.txt.age
 
 {{ if ne .osid "windows" }}
 .config/komorebi

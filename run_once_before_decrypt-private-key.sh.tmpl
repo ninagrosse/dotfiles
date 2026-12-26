@@ -1,9 +1,9 @@
 #!/bin/sh
 
-if [ ! -f "${HOME}/.config/chezmoi/key.txt" ]; then
+if [ ! -f "${HOME}/.config/chezmoi/key-pq.txt" ]; then
   mkdir -p "${HOME}/.config/chezmoi"
-  chezmoi age decrypt --output "${HOME}/.config/chezmoi/key.txt" --passphrase "{{ .chezmoi.sourceDir }}/key.txt.age"
-  chmod 600 "${HOME}/.config/chezmoi/key.txt"
+  chezmoi age decrypt --output "${HOME}/.config/chezmoi/key-pq.txt" --passphrase "{{ .chezmoi.sourceDir }}/key-pq.txt.age"
+  chmod 600 "${HOME}/.config/chezmoi/key-pq.txt"
 fi
 
 # vim:filetype=sh
